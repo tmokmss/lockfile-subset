@@ -163,7 +163,7 @@ describe('workspace yaml', () => {
       packageNames: ['chalk'],
     })
 
-    expect(result.workspaceYaml.allowBuilds).toEqual(['esbuild'])
+    expect(result.workspaceYaml.allowBuilds).toEqual({ esbuild: true })
     expect(result.workspaceYaml.minimumReleaseAge).toBe(1440)
     // Lockfile-checked fields stay out of the generated config
     expect(result.workspaceYaml).not.toHaveProperty('catalog')
