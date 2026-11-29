@@ -1,3 +1,18 @@
+## [1.5.1](https://github.com/tmokmss/lockfile-subset/compare/v1.5.0...v1.5.1) (2026-11-29)
+
+
+### Bug Fixes
+
+* **deps:** upgrade @npmcli/arborist to v10 ([#15](https://github.com/tmokmss/lockfile-subset/issues/15)) ([9706460](https://github.com/tmokmss/lockfile-subset/commit/97064602de477163dd6165ae560d532422e92350))
+
+
+### BREAKING CHANGES
+
+* **deps:** @npmcli/arborist 10 requires Node.js ^22.22.2 || ^24.15.0 || >=26.0.0, so Node.js 20 is no longer supported.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_019Yn7HcdcVnRt74MZVrBLyz
+
 # [1.5.0](https://github.com/tmokmss/lockfile-subset/compare/v1.4.1...v1.5.0) (2026-08-14)
 
 
