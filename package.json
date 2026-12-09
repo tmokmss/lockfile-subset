@@ -1,6 +1,6 @@
 {
   "name": "lockfile-subset",
-  "version": "2.0.1",
+  "version": "0.0.0-semantic-release",
   "description": "Extract a subset of package-lock.json, pnpm-lock.yaml, or yarn.lock for specified packages and their transitive dependencies",
   "type": "module",
   "bin": {
@@ -36,8 +36,6 @@
     "node": "^22.22.2 || ^24.15.0 || >=26.0.0"
   },
   "devDependencies": {
-    "@semantic-release/changelog": "^6.0.3",
-    "@semantic-release/git": "^10.0.1",
     "@types/js-yaml": "^4.0.9",
     "@types/node": "^25.5.0",
     "@types/npmcli__arborist": "^6.3.3",
