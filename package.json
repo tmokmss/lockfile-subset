@@ -48,9 +48,5 @@
     "@npmcli/arborist": "^10.0.5",
     "@yarnpkg/lockfile": "^1.1.0",
     "js-yaml": "^4.1.1"
-  },
-  "overrides": {
-    "tar": "^8.1.12",
-    "minimatch": "^11.0.22"
   }
 }
